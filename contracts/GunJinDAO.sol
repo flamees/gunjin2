@@ -64,7 +64,7 @@ contract GunJinDAO is IERC721Metadata {
     constructor() {
         owner = msg.sender;
         emit OwnershipTransferred(address(0), msg.sender);
-        baseURI = "https://raw.githubusercontent.com/flamees/gunjin/refs/heads/main/metadata/";
+        baseURI = "https://raw.githubusercontent.com/flamees/gunjin2/refs/heads/main/metadata/";
     }
 
     function mint(uint256 amount) external onlyOwner {
